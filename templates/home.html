@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Manatee Audio Processor{% endblock %}
+{% block banner_title %}Welcome to Manatee Audio Processor{% endblock %}
+
+{% block content %}
+<!-- main introduction card -->
+<div class="card">
+   <h2>Audio Processing Made Simple</h2>
+   <p>Welcome to Manatee, your all-in-one solution for audio separation and processing. Choose one of our features below:</p>
+</div>
+
+<!-- container for all link cards -->
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px;">
+   <!-- music separation card -->
+   <div style="flex: 1; min-width: 300px;">
+       <div class="card">
+           <h3>🎵 Music Separation</h3>
+           <p>Separate your music tracks into different instrument components like drums, bass, vocals, and other.</p>
+           <a href="/music" class="btn btn-primary">Go to Music Separation</a>
+       </div>
+   </div>
+
+   <!-- vocal separation card -->
+   <div style="flex: 1; min-width: 300px;">
+       <div class="card">
+           <h3>🎤 Vocal Separation</h3>
+           <p>Extract vocals from your audio tracks with our precision voice isolation technology.</p>
+           <a href="/vocal" class="btn btn-primary">Go to Vocal Separation</a>
+       </div>
+   </div>
+</div>
+
+<!-- file management card -->
+<div class="card" style="margin-top: 20px;">
+   <h3>📁 Manage Your Audio Files</h3>
+   <p>Upload new audio files or manage your existing audio library.</p>
+   <!-- button container -->
+   <div style="display: flex; gap: 10px;">
+       <a href="/upload" class="btn btn-primary">Upload Audio</a>
+       <a href="/audio_player" class="btn btn-secondary">View Your Files</a>
+   </div>
+</div>
+{% endblock %}
